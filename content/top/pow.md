@@ -1,3 +1,8 @@
+![2026-11-13-Minister-Meyer-auf-Klimastreik.jpg](/img/pow/2026-11-13-Minister-Meyer-auf-Klimastreik.jpg)
+Der niedersächsische Minister für Umwelt, Energie und Klima, Christian Meyer, berichtet am 13.11.2026 von der Energiemisnister-Konferenz in Göttingen und ermutigt die Klimabewegung zu weiterem Engagement für eine lebenswerte Zukunft
+
+------------------
+
 ![2026-10-04-es-brennt_Menschenkette.jpg](/img/pow/2026-10-04-es-brennt_Menschenkette.jpg)
 Wegen des großen Andrangs zur Menschenkette 'es brennt' am 4. Oktober 2026 mussten die Teilnehmer*innen teilweise übereinander gestapelt werden.
 
