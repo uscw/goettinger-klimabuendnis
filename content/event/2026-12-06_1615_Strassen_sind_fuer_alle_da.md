@@ -2,17 +2,17 @@
 layout:        events
 title:         "Strassen sind für alle da"
 subtitle:      "Bunte Fahrraddemo von KidicalMass Göttingen"
-date:          2026-11-26T16:15:00+01:00
-etime:         2026-11-26T18:15:00+01:00
-publishdate:   2026-11-26T00:00:00+01:00
+date:          2026-12-06T16:15:00+01:00
+etime:         2026-12-06T18:15:00+01:00
+publishdate:   2026-11-27T00:00:00+01:00
 author:        "KidicalMass Göttingen"
 place:         "Neues Rathaus Goettingen"
-URL:           "/2026/11/26/16/15/Strassen_sind_fuer_alle_da"
+URL:           "/2026/12/06/16/15/Strassen_sind_fuer_alle_da"
 locURL:        ""
 image:         "/img/banner/2023-03-17-KidicalMass.jpg"
 ---
 
-**Veranstaltung: 26. November 2026, 16:15 Uhr, Neues Rathaus Göttingen**
+**Veranstaltung: 06. Dezember 2026, 16:15 Uhr, Neues Rathaus Goettingen**
 
 Strassen sind für alle da
 ===========
@@ -21,7 +21,8 @@ Bunte Fahrraddemo von KidicalMass Göttingen
 -----------
 
 
-Kalenderdatei: [📆](/ics/2026-11-26_16-15_strassen_sind_fuer_alle_da.ics)
+Kalenderdatei: [📆](/ics/2026-12-06_16-15_strassen_sind_fuer_alle_da.ics)
+
 
 Wir wollen am 06.12.2026 wieder gemeinsam mit euch auf die Straße. Los geht es um 16:15 Uhr am Neuen Rathaus. 🚴‍♀️🚴‍♂️🚴
 
