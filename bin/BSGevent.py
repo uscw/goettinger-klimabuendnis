@@ -2,6 +2,7 @@ import sys
 from datetime import date, datetime, timezone, timedelta
 #from event
 import event
+import random
 
 usage = """
 siehe https://www.biologische-schutzgemeinschaft.de/files/Programm.pdf
@@ -61,7 +62,14 @@ class eventBSG():
         self.author = "Biologische Schutzgemeinschaft Göttingen e.V. (BSG)"
         self.locURL = "http://www.biologische-schutzgemeinschaft.de/programm.html"
         self.header = False
-        self.image = "/img/banner/2021-02-25-Göttingen-Holzbiene.jpg"
+        self.image = ["/img/banner/2022-10-04_Peperoni.jpg",
+                           "/img/banner/2021-02-05_welt_in_der_hand.jpg",
+                           "/img/banner/2021-02-25-Göttingen-Holzbiene.jpg",
+                           "/img/banner/2026-06-10-Parklets-in-Goettingen.png",
+                           "/img/banner/2026-03-07-Maerzenbecher.jpg",
+                           "/img/banner/2025-06-29-Segelfalter.jpg"
+                           ]
+        self.image = self.image[random.randrange(0, len(self.image))]
         self.text = """
 Wir bitten um **Anmeldung** zu den Veranstaltungen unter mail@biologische-schutzgemeinschaft.de
 

@@ -5,7 +5,7 @@ import uuid
 from datetime import date, datetime, timezone, timedelta
 from dateutil.relativedelta import relativedelta
 import icalendar
-
+import random
         
 homeDir = "/home/uschwar1/ownCloud/AC/html/hugo/goettinger-klimabuendnis"
 homeDir = "/home/uschwar1/Dokumente/goettinger-klimabuendnis"
@@ -218,6 +218,20 @@ class ics_genres():
                 "author" : "GöKB",
                 "image" : "/img/banner/2022-10-04_Peperoni.jpg",
                 "locURL" : "https://goettinger-klimabuendnis.de"
+            },
+            "gunz" : {
+                "subtitle" : "",
+                "author" : "GUNZ",
+                "image" : ["/img/banner/2022-10-04_Peperoni.jpg",
+                           "/img/banner/2022-09-10-Wurzelgemuese.png",
+                           "/img/banner/2021-02-05_welt_in_der_hand.jpg",
+                           "/img/banner/2021-02-25-Göttingen-Holzbiene.jpg",
+                           "/img/banner/2022-10-04_Peperoni.jpg",
+                           "/img/banner/2026-06-10-Parklets-in-Goettingen.png",
+                           "/img/banner/2026-09-04-Ernaehrung.jpg"
+                           ],
+                "location" : "GUNZ, Geiststr.2, Göttingen",
+                "locURL" : "https://www.goettinger-umweltzentrum.de/"
             }
         }
         return
@@ -478,10 +492,17 @@ class event():
             # else:
             #     LocURL = generic_fields["locURL"]
             LocURL = generic_fields["locURL"]
-            Place = event['LOCATION']
+            try:
+                Place = event['LOCATION']
+            except:
+                Place = generic_fields["location"]
             Author = generic_fields["author"]
             Image =  generic_fields["image"]
+            if isinstance(Image,list):
+                idx = random.randrange(0, len(Image))
+                Image = Image[idx]
             Text = event['DESCRIPTION']
+            Text = Text.replace("\n","  \n")
 
         # url = "/" + Date.split("T")[0].replace("-","/") + "/" + Time.replace(":","/") + "/"
         url = datetime.strftime(sTime, "/%Y/%m/%d/%H/%M/")
@@ -660,7 +681,7 @@ class event():
             new_evt = self.get_new_event(evt)
             self.dict2eventICAL(new_evt)
             outFN = self.dict2eventMD(new_evt, publish_delta=publish_delta)
-        elif file.endswith(".ics"):
+        elif file.endswith(".ics") or file.endswith(".ical"):
             new_evt = self.get_event_from_ics(file,genre=second_parm)
             self.dict2eventICAL(new_evt)
             outFN = self.dict2eventMD(new_evt, publish_delta=publish_delta)
@@ -683,7 +704,7 @@ class event():
                 ans = sys.stdin.readline()[:-1]
                 inFN = outFN
         else:
-            print("File " + str(file) + " cannot be processed!")
+            print("File " + str(file) + " cannot be processed, wrong file extension!")
             
 ##########################
 if __name__ == '__main__':
