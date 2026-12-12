@@ -1,3 +1,8 @@
+![2026-12-06-KidicalMass.jpg](/img/pow/2026-12-06-KidicalMass.jpg)
+Die KidicalMass auf Nikolaustour am 6.12.2026 mit vielen bunten Lichtern durch die Innenstadt
+
+------------------
+
 ![2026-11-13-Minister-Meyer-auf-Klimastreik.jpg](/img/pow/2026-11-13-Minister-Meyer-auf-Klimastreik.jpg)
 Der niedersächsische Minister für Umwelt, Energie und Klima, Christian Meyer, berichtet am 13.11.2026 von der Energiemisnister-Konferenz in Göttingen und ermutigt die Klimabewegung zu weiterem Engagement für eine lebenswerte Zukunft
 
