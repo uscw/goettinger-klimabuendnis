@@ -1,3 +1,8 @@
+![2026-12-18-Kundgebung-Auditorium.jpg](/img/pow/2026-12-18-Kundgebung-Auditorium.jpg)
+Am 18.12.2026 versammeln sich ca. 1500 Menschen  in Göttingen, um für die Unterstützung der Menschen in Sachsen-Anhalt und  speziell in der Partnerstadt Wittenberg gegen rechte Politik zu  demonstrieren.
+
+------------------
+
 ![2026-12-06-KidicalMass.jpg](/img/pow/2026-12-06-KidicalMass.jpg)
 Die KidicalMass auf Nikolaustour am 6.12.2026 mit vielen bunten Lichtern durch die Innenstadt
 
